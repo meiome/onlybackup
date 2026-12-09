@@ -3,9 +3,9 @@ module github.com/meiome/onlybackup
 go 1.27.4
 
 require (
-	filippo.io/age v1.3.2
-	github.com/mattn/go-sqlite3 v1.14.52
-	golang.org/x/sys v0.48.0
+	filippo.io/age v1.4.0
+	github.com/mattn/go-sqlite3 v1.14.53
+	golang.org/x/sys v0.51.0
 )
 
 require (
